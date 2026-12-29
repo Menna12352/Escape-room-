@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Escape Room</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#1d120d;color:#fff3dc;font:22px Georgia,serif;text-align:center;padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)}
+#main{display:flex;justify-content:center;align-items:center;gap:6px}
+#seal{display:flex;flex-direction:column;gap:6px;width:100px;flex:none;font-size:18px}
+button:disabled{opacity:.45;font-size:15px}
+#room{display:block;min-width:0;width:min(calc(100% - 106px),calc((100vh - 230px)*1.776));touch-action:manipulation}
+#msg{min-height:44px;margin:6px 10px}
+#bar{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+button{font:inherit;min-width:60px;height:56px;background:#593c29;color:#fff3dc;padding:0 16px;border:2px solid #8a6a4a;border-radius:6px}
+button.sel{border-color:#ffd56b;background:#7a5638}
+button img{height:44px;vertical-align:middle}
+dialog{font-size:24px;width:520px;background:#fff8e8;color:#593c29;border:3px solid #593c29;border-radius:8px;text-align:center;max-width:92vw;margin-top:5vh}
+dialog input{font:inherit;padding:8px;width:100%;margin:8px 0;text-align:center;text-transform:uppercase}
+#top{margin:8px}
+</style></head><body>
+<div id="main"><canvas id="room" width="1671" height="941"></canvas><div id="seal"></div></div>
+<div id="msg">Loading…</div>
+<div id="bar"></div>
+<div id="top"><button id="mus">Music ON</button> <button id="re">Restart</button></div>
+<dialog id="cipher"><p>The hidden writing reveals:</p><h2>VOEFS UIF SVH</h2><p>Shift every letter BACK by 1</p>
+<input id="ans" autocomplete="off"><div id="fb"></div><button id="ok">Submit</button> <button id="close">Close</button></dialog>
+<dialog id="panel"><h2 id="pt"></h2><p id="px" style="white-space:pre-line"></p><input id="pa" autocomplete="off" style="text-transform:none"><div id="pf"></div><button id="pok">Submit</button> <button id="pc">Close</button></dialog>
+<script src="https://cdn.jsdelivr.net/npm/swipl-wasm@8.3.1/dist/swipl/swipl-bundle.js"></script>
+<script src="texts.js"></script>
+<script src="game.js"></script>
+</body></html>
