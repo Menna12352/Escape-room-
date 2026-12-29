@@ -37,12 +37,35 @@ texts.js     clues and pop-up messages
 assets/      images and music
 ```
 
+## 💻 Run locally
 
-## 👩‍💻 About
+```bash
+python -m http.server 8000
+```
 
-A college team project for a Prolog course.
+Then open http://localhost:8000 (an internet connection is needed to load SWI-Prolog).
+
+## 🧩 Who did what
+
+| Part | By |
+|---|---|
+| Puzzle 1: the note and the floorboard | Nour Ahmed & Haneen Ayman |
+| Puzzle 2: the chest, the clock and the mirror | Menna Naam & Menna Mohamed |
+| Puzzle 3: the statue and the sphere | Abrar Alaa & Noura Bakr |
+| Puzzle 4: the seal, the key and the door | Sara Mahmoud |
 
 ## 👥 Team
 
-- Menna Mohamed – https://github.com/Menna12352
-- 
+| Name | GitHub |
+|---|---|
+| Menna Mohamed | [Menna12352](https://github.com/Menna12352) |
+| Menna Naam | — |
+| Nour Ahmed | — |
+| Haneen Ayman | — |
+| Abrar Alaa | — |
+| Noura Bakr | — |
+| Sara Mahmoud | — |
+
+**Course:** Logic Programming (AI313)
+
+**Supervised by:** Eng. Youssef Ekramy
