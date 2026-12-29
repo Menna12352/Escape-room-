@@ -48,3 +48,8 @@ Then open http://localhost:8000 (an internet connection is needed to load SWI-Pr
 ## 👩‍💻 About
 
 A college team project for a Prolog course.
+
+## 👥 Team
+
+- Menna Mohamed – https://github.com/Menna12352
+- 
