@@ -16,11 +16,30 @@ button img{height:44px;vertical-align:middle}
 dialog{font-size:24px;width:520px;background:#fff8e8;color:#593c29;border:3px solid #593c29;border-radius:8px;text-align:center;max-width:92vw;margin-top:5vh}
 dialog input{font:inherit;padding:8px;width:100%;margin:8px 0;text-align:center;text-transform:uppercase}
 #top{margin:8px}
+@media (pointer:coarse){
+body{padding:0;overflow:hidden;font-size:14px}
+#app{position:fixed;top:0;left:0;width:100vw;height:100vh;height:100dvh;display:flex;flex-direction:column}
+#main{flex:1;min-height:0;container-type:size;gap:4px}
+#room{width:min(calc(100cqw - 68px),177.6cqh)}
+#seal{width:64px;font-size:12px}
+#msg{min-height:0;margin:2px 6px;line-height:1.2}
+#foot{display:flex;justify-content:center;gap:6px;padding-bottom:4px}
+#bar{flex-wrap:nowrap;gap:3px;min-width:0;overflow-x:auto;justify-content:safe center}
+#top{margin:0;display:flex;gap:3px}
+button{min-width:40px;height:38px;padding:0 5px;font-size:13px;flex:none}
+button img{height:30px}
+button:disabled{font-size:10px}
+dialog{font-size:16px;margin:auto;overflow:auto;max-height:90vh;width:80vw}
+}
+@media (pointer:coarse) and (orientation:portrait){
+#app{width:100vh;width:100dvh;height:100vw;transform-origin:0 0;transform:translate(100vw,0) rotate(90deg)}
+dialog{transform:rotate(90deg);width:70vh;max-width:70vh;max-height:88vw}
+}
 </style></head><body>
-<div id="main"><canvas id="room" width="1671" height="941"></canvas><div id="seal"></div></div>
+<div id="app"><div id="main"><canvas id="room" width="1671" height="941"></canvas><div id="seal"></div></div>
 <div id="msg">Loading…</div>
-<div id="bar"></div>
-<div id="top"><button id="mus">Music ON</button> <button id="re">Restart</button></div>
+<div id="foot"><div id="bar"></div>
+<div id="top"><button id="mus">Music ON</button> <button id="re">Restart</button></div></div></div>
 <dialog id="cipher"><p>The hidden writing reveals:</p><h2>VOEFS UIF SVH</h2><p>Shift every letter BACK by 1</p>
 <input id="ans" autocomplete="off"><div id="fb"></div><button id="ok">Submit</button> <button id="close">Close</button></dialog>
 <dialog id="panel"><h2 id="pt"></h2><p id="px" style="white-space:pre-line"></p><input id="pa" autocomplete="off" style="text-transform:none"><div id="pf"></div><button id="pok">Submit</button> <button id="pc">Close</button></dialog>

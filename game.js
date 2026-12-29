@@ -45,7 +45,9 @@ cv.onclick = e => {
   if (!P) return;
   if (!muted) music.play().catch(() => {});
   const r = cv.getBoundingClientRect();
-  const x = (e.clientX - r.left) * 1671 / r.width, y = (e.clientY - r.top) * 941 / r.height;
+  const turned = matchMedia('(pointer:coarse) and (orientation:portrait)').matches;
+  const x = turned ? (e.clientY - r.top) * 1671 / r.height : (e.clientX - r.left) * 1671 / r.width;
+  const y = turned ? (r.right - e.clientX) * 941 / r.width : (e.clientY - r.top) * 941 / r.height;
   const hit = Object.keys(AREAS).find(k => { const [a,b,c,d] = AREAS[k]; return x>=a && x<=c && y>=b && y<=d; });
   const held = selected;
   if (hit === 'books') act('take_diary');
