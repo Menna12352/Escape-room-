@@ -37,13 +37,6 @@ texts.js     clues and pop-up messages
 assets/      images and music
 ```
 
-## 💻 Run locally
-
-```bash
-python -m http.server 8000
-```
-
-Then open http://localhost:8000 (an internet connection is needed to load SWI-Prolog).
 
 ## 👩‍💻 About
 
